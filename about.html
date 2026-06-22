@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<title>Healthy Hoops</title>
+</head>
+<body>
+    <section class="sub-header">
+        <nav> <!--navigation bars on the top-->
+            <a href="index.html"><img src="images/healthy hoop icon.png"></a> <!--Logo-->
+            <div class="nav-links" id="navLinks"> <!--icons class for onclick-->
+                <i class="fa fa-times" aria-hidden="true" onclick="HideMenu()"></i> <!--Close icon on smaller screen-->
+                <ul> <!--links to other pages-->
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">EVENTS</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="ShowMenu()"></i><!--Menu icon on smaller screen-->
+        </nav>
+<!--ABOUT US HEADER-->
+        <h1>Who We Are ?</h1>
+    </section>
+
+    <!--About Us Content-->
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>HEALTHY HOOPS BASKETBALL</h1>
+                <p>Healthy Hoops Basketball is Ghana’s leading youth basketball development organization dedicated to empowering young athletes through sports, education, leadership, and healthy living.
+                 <br> We provide elite basketball training, high school tournaments, player development programs, coaching clinics, and community outreach initiatives designed to help young people unlock their full potential both on and off the court.
+                <br> Our mission is to create opportunities for aspiring basketball players by connecting them with high-quality coaching, competitive platforms, mentorship, and pathways to academic and athletic success. 
+                <BR>Through our signature tournaments, training tours, camps, and development programs, we inspire the next generation of athletes to build discipline, confidence, teamwork, and leadership skills.
+                <br>Healthy Hoops Basketball organizes premier high school basketball competitions, including 3x3 tournaments, skills development camps, and nationwide basketball tours that bring together talented student-athletes from across Ghana.
+                We work closely with schools, coaches, parents, and partners to promote youth sports participation and create a thriving basketball ecosystem.
+                <br> Whether you’re a player looking to improve your game, a school seeking competitive opportunities, or a partner interested in supporting youth development through sports, 
+                Healthy Hoops Basketball is committed to building champions in sport, education, and life.</p>
+                    <a href="https://www.instagram.com/healthyhoopsgh?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="btn about-btn">Follow our Journey</a>
+            </div>
+            <div class="about-col">
+                <img src="images/appreciation.jpg">
+            </div>
+        </div>
+    </section>
+
+
+      <!--footer -->
+    <section class="footer">
+        <H4></H4>
+        <p> Ghana’s leading youth basketball development organization 
+        <br> dedicated to empowering young athletes through sports, education, leadership, and healthy living.</p>
+    <div class="icons">
+        <i class="fab fa-facebook" aria-hidden="true"></i>
+        <i class="fab fa-instagram" aria-hidden="true"></i>
+        <i class="fab fa-twitter" aria-hidden="true"></i>
+    </div>
+    <p><i class="fa fa-copyright" aria-hidden="true"> 2026 Healthy Hoops Basketball.  All Rights Reserved.</i></p>
+    </section>
+
+
+
+
+<!--JS for toggle menu on small screen-->
+<script>
+    var navLinks = document.getElementById("navLinks")
+    function ShowMenu(){
+        navLinks.style.right="0";
+    }
+    function HideMenu(){
+        navLinks.style.right="-200px";
+    }
+</script>
+
+</body>
+
+</html>

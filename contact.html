@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<title>Healthy Hoops</title>
+</head>
+<body>
+    <section class="sub-header">
+        <nav> <!--navigation bars on the top-->
+            <a href="index.html"><img src="images/healthy hoop icon.png"></a> <!--Logo-->
+            <div class="nav-links" id="navLinks"> <!--icons class for onclick-->
+                <i class="fa fa-times" aria-hidden="true" onclick="HideMenu()"></i> <!--Close icon on smaller screen-->
+                <ul> <!--links to other pages-->
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="events.html">EVENTS</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" aria-hidden="true" onclick="ShowMenu()"></i><!--Menu icon on smaller screen-->
+        </nav>
+<!--CONTACT US HEADER-->
+        <h1>Contact Us</h1>
+    </section>
+<!--contact us -->
+  <section class="location">
+    <!--ADDING MAP TO CONTACT PAGE-->
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.769663147922!2d-0.22577629999999999!3d5.601007999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfdf99ab66a19ecd%3A0xcfcd8f8282250d30!2sTBC%20Basketball%20Court!5e0!3m2!1sen!2sgh!4v1781620876996!5m2!1sen!2sgh" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+  </section>
+
+    <!--CONTACT FORM-->
+<SECTION class="contact-us">
+    <div class="row">
+        <div class="contact-col">
+            <div>
+                <i class="fas fa-home" aria-hidden="true"></i>
+                <span>
+                    <h5>TBC Basketball Court</h5>
+                    <p>76 Fourth Rd, Accra</p>
+                </span>
+            </div>
+        
+        <div>
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <span>
+                <h5>+233 203 004 058 </h5>
+            </span>
+        </div>   
+        <div>
+            <i class="fas fa-envelope-open" aria-hidden="true"></i>
+            <span>
+                <h5>hoopshealthy@gmail.com</h5>
+                <p>Email us your query</p>
+            </span>
+        </div>
+     </div>
+     <!--CONTACT US FORM -->
+        <div class="contact-col">
+            <form action="formhandler.php" method="post">
+                <input type="text"  name="name" placeholder="Enter your name" required>
+                <input type="email" name="email" placeholder="Enter email address" required>
+                <input type="text"  name="subject" placeholder="Enter your subject" required>
+                <textarea rows="8"  name="message" placeholder="Message" required></textarea>
+                <button type="submit" class="btn about-btn">Send Message</button>
+            </form>
+        </div>
+    </div>
+</SECTION>
+      <!--footer -->
+    <section class="footer">
+        <H4></H4>
+        <p> Ghana’s leading youth basketball development organization 
+        <br> dedicated to empowering young athletes through sports, education, leadership, and healthy living.</p>
+    <div class="icons">
+        <i class="fab fa-facebook" aria-hidden="true"></i>
+        <i class="fab fa-instagram" aria-hidden="true"></i>
+        <i class="fab fa-twitter" aria-hidden="true"></i>
+        <i class="fab fa-linkedin" aria-hidden="true"></i>
+    </div>
+    <p><i class="fa fa-copyright" aria-hidden="true"> 2026 Healthy Hoops Basketball.  All Rights Reserved.</i></p>
+    </section>
+
+<!--JS for toggle menu on small screen-->
+<script>
+    var navLinks = document.getElementById("navLinks")
+    function ShowMenu(){
+        navLinks.style.right="0";
+    }
+    function HideMenu(){
+        navLinks.style.right="-200px";
+    }
+</script>
+
+</body>
+
+</html>
